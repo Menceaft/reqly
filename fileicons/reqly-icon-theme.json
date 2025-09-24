@@ -1,0 +1,14 @@
+{
+  "iconDefinitions": {
+    "reqly-file": {
+      "iconPath": "../icons/reqly-icon.png"
+    }
+  },
+  "fileExtensions": {
+    "req": "reqly-file"
+  },
+  "fileNames": {},
+  "languageIds": {
+    "reqly": "reqly-file"
+  }
+}

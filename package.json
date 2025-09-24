@@ -1,0 +1,36 @@
+{
+    "name": "reqly",
+    "displayName": "Reqly",
+    "description": "Support for Reqly language",
+    "version": "0.0.1",
+    "engines": {
+        "vscode": "^1.104.0"
+    },
+    "categories": [
+        "Programming Languages"
+    ],
+    "author": {
+        "name": "Angelo Ntoto",
+        "email": "AngeloNtoto7@gmail.com"
+    },
+    "icon": "icons/reqly-icon.png",
+
+    "contributes": {
+        "languages": [{
+            "id": "reqly",
+            "aliases": ["Reqly", "reqly"],
+            "extensions": [".req", ".rq", ".reqly", ".rql"],
+            "configuration": "./language-configuration.json"
+        }],
+        "grammars": [{
+            "language": "reqly",
+            "scopeName": "source.reqly",
+            "path": "./syntaxes/reqly.tmLanguage.json"
+        }],
+        "iconThemes": [{
+            "id": "reqly-icons",
+            "label": "Reqly Icons",
+            "path": "./fileicons/reqly-icon-theme.json"
+        }]
+    }
+}
