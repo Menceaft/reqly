@@ -8,7 +8,6 @@
             "include": "#strings"
         },
         { "match": "\\blet\\b", "name": "keyword.declaration.reqly" },
-        { "match": "\\blet\\b", "name": "keyword.declaration.reqly" },
         { "match": "\\bref\\b", "name": "keyword.other.reqly" },
         { "match": "\\b(auto|int|string|float)\\b", "name": "storage.type.reqly" },
         { "match": "\".*?\"", "name": "string.quoted.double.reqly" },

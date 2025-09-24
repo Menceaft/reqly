@@ -13,8 +13,12 @@
         "name": "Angelo Ntoto",
         "email": "AngeloNtoto7@gmail.com"
     },
+    "publisher": "AngeloNtoto",
     "icon": "icons/reqly-icon.png",
-
+    "repository": {
+        "type": "git",
+        "url": " https://github.com/Menceaft/reqly.git"
+    },
     "contributes": {
         "languages": [{
             "id": "reqly",

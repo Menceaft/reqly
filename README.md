@@ -1,6 +1,6 @@
 # Reqly Language Support for VS Code
 
-![Reqly Logo](icons/reqly-icon.png)
+![Reqly Logo](https://github.com/Menceaft/reqly/blob/master/icons/reqly-icon.png)
 
 Reqly is a lightweight experimental programming language with:
 - **Optional typing** (like TypeScript)
