@@ -2,7 +2,7 @@
     "name": "reqly",
     "displayName": "Reqly",
     "description": "Support for Reqly language",
-    "version": "0.0.1",
+    "version": "0.0.3",
     "engines": {
         "vscode": "^1.104.0"
     },
@@ -14,7 +14,7 @@
         "email": "AngeloNtoto7@gmail.com"
     },
     "publisher": "AngeloNtoto",
-    "icon": "icons/reqly-icon.png",
+    "icon": "icons/reqly2.png",
     "repository": {
         "type": "git",
         "url": " https://github.com/Menceaft/reqly.git"
